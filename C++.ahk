@@ -22,7 +22,7 @@ XButton2::
 return
 
 ; STEP OVER IN DEBUG -- DPI 1
-=::
+F8::
 	send, {f10}
 return
 
@@ -78,9 +78,24 @@ XButton2 & WheelDown::
 	send, !{down}
 return
 
-; STOP RUN/DEBUG -- FWD + z
-XButton2 & z::
+; STOP RUN/DEBUG -- FWD + x
+XButton2 & x::
 	send, +{f5}
+return
+
+; UNDO -- FWD + z
+XButton2 & z::
+	send, ^z
+return
+
+; QUICK FIX -- FWD + t
+XButton2 & t::
+	send, ^.
+return
+
+; SELECT ALL -- FWD + a
+XButton2 & a::
+	send, ^a
 return
 
 
